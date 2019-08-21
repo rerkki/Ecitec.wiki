@@ -41,6 +41,7 @@ All are working examples, but I'm not a professional developer and my coding sty
 `>heroku create` <p>
 `>git push Heroku master` <p>
 `>scale web=0 worker=0` <p>
+
 You do not have to modify the _Package.JSON_ and the _Procfile files_, use these as they are. 
 More detailed instructions on deployment can be found from Heroku Development Center;
 https://devcenter.heroku.com/articles/deploying-nodejs
