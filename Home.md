@@ -24,7 +24,7 @@ This repository contains IoT code examples that I'm using in my lectures. All ar
 
 ### Deployment of NodeJS Clients
 * Create an account to Heroku.com.
-* Clone the mqtt_index.js and mqtt_mongo.js folders with all contents to your computer.
+* Clone the project folders with all contents to your computer.
 * Requirements; npm and Git must be installed.
 * Open terminal and browse to project folders.
 * Execute all commands below at project app folder: <p>
