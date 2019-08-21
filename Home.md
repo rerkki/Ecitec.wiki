@@ -20,4 +20,4 @@ This repository contains IoT code examples that I'm using in my lectures. All ar
 ## Instructions
 ### Setting up MongoDB database for measurement data
 * Create an account to MongoDB Atlas. Configure and test it according to instructions to see that you have access from your computer. It is easiest to configure the access from any IP address.
-* Modify the mqtt_mongo.js code so that the MongoClient.Connect function includes your username, password and database address. Both database and collection names must be _DHT_data_.
+* Modify the mqtt_mongo.js code so that the _MongoClient.Connect_ function includes your username, password and database address. Both database and collection names must be _DHT_data_.
