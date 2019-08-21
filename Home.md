@@ -21,10 +21,6 @@ All are working examples, but I'm not a professional developer and my coding sty
 ![](https://user-images.githubusercontent.com/25122113/63436674-c3dd1b80-c431-11e9-9731-7513e616c4df.PNG)
 
 ## Instructions
-
-### In cloud or locally?
-A scope of the project was to teach the use of cloud environments (Mongo DB, Heroku), but everything works also locally.
-
 ### Setting up MongoDB database for measurement data
 * Create an account to MongoDB Atlas. Configure and test it according to instructions to see that you have access from your computer. It is easiest to configure the access from any IP address.
 * Modify the mqtt_mongo.js code so that the _MongoClient.Connect_ function includes your username, password and database address. Both database and collection names must be _DHT_data_.
