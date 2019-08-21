@@ -28,16 +28,16 @@ This repository contains IoT code examples that I'm using in my lectures. All ar
 * Requirements; npm and Git must be installed.
 * Open terminal and browse to project folders.
 * Execute all commands below at project app folder: <p>
-`npm init (create Package.json)` <p>
-`npm install mqtt --s (mqtt_mongo and mqtt_index)` <p>
-`npm install mongo --s (mqtt_mongo only)` <p>
-`npm install` <p>
-`npm add .` <p>
-`npm commit –m “your comments here”` <p>
-`heroku login` <p>
-`heroku create` <p>
-`git push Heroku master` <p>
-`scale web=0 worker=0` <p>
+`>npm init (create Package.json)` <p>
+`>npm install mqtt --s (mqtt_mongo and mqtt_index)` <p>
+`>npm install mongo --s (mqtt_mongo only)` <p>
+`>npm install` <p>
+`>npm add .` <p>
+`>npm commit –m “your comments here”` <p>
+`>heroku login` <p>
+`>heroku create` <p>
+`>git push Heroku master` <p>
+`>scale web=0 worker=0` <p>
 You do not have to modify the _Package.JSON_ and the _Procfile files_, use these as they are. 
 More detailed instructions on deployment can be found from Heroku Development Center;
 https://devcenter.heroku.com/articles/deploying-nodejs
