@@ -12,13 +12,11 @@ All are working examples, but I'm not a professional developer and my coding sty
 * Purpose of this project: to teach common IoT technologies and concepts by creating an IoT system from commonly used hardware (Raspberry Pi:s and DHT sensors), cloud environments (HiveMQ MQTT Broker, Heroku and Mongo Atlas) and a data analysis tool (R/R Studio).
 
 ## Structure
-* Measurement layer consists of Rpi nodes with DHT11 temp/humid sensors and Paho MQTT PubSub Client
-* A scheduler (MQTT_index) requests data and the request (index) is also included into return topic
-* synchronous operation of Rpi nodes
-* data is easier to process
-* MQTT_mongo subscribes return topics and inserts the data to MongoDB
-* MQTT_index and MQTT_mongo are NodeJS apps that run in a “worker” process in Heroku Cloud
-* Data can be analyzed and visualized with R, mongolite API provides an easy way to connect R to MongoDB Atlas
+* Measurement layer consists of Rpi nodes with DHT11 temp/humid sensors and Paho MQTT PubSub Client.
+* A scheduler (MQTT_index) requests data, the request (index #) is copied into return topic. This way, the RPi nodes work more synchronously and the data is easier to process afterwards.
+* The mqtt_mongo client subscribes return topics and inserts the data to MongoDB.
+* The mqtt_index and mqtt_mongo are NodeJS apps that run in a “worker” process in Heroku Cloud.
+* Data can be analyzed and visualized with R, mongolite API provides an easy way to connect R to MongoDB Atlas.
 
 ![](https://user-images.githubusercontent.com/25122113/63436674-c3dd1b80-c431-11e9-9731-7513e616c4df.PNG)
 
@@ -32,7 +30,7 @@ All are working examples, but I'm not a professional developer and my coding sty
 * Clone the project folders with all contents to your computer.
 * Requirements; npm and Git must be installed.
 * Open terminal and browse to project folders.
-* Execute all commands below at project app folder: <p>
+* Execute all commands below (at each project folder separately): <p>
 `>npm init (create Package.json)` <p>
 `>npm install mqtt --s (mqtt_mongo and mqtt_index)` <p>
 `>npm install mongo --s (mqtt_mongo only)` <p>
