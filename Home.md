@@ -23,5 +23,22 @@ This repository contains IoT code examples that I'm using in my lectures. All ar
 * Modify the mqtt_mongo.js code so that the _MongoClient.Connect_ function includes your username, password and database address. Both database and collection names must be _DHT_data_.
 
 ### Deployment of NodeJS Clients
-Create an account t* o Heroku.com.
+* Create an account to Heroku.com.
 * Clone the mqtt_index.js and mqtt_mongo.js folders with all contents to your computer.
+* Requirements; npm and Git must be installed.
+* Open terminal and browse to project folders.
+* Execute all commands below at project app folder: <p>
+`npm init (create Package.json)` <p>
+`npm install mqtt --s (mqtt_mongo and mqtt_index)` <p>
+`npm install mongo --s (mqtt_mongo only)` <p>
+`npm install` <p>
+`npm add .` <p>
+`npm commit –m “your comments here”` <p>
+`heroku login` <p>
+`heroku create` <p>
+`git push Heroku master` <p>
+`scale web=0 worker=0` <p>
+You do not have to modify the Package.JSON and the Procfile files, use these as they are
+More detailed instructions on deployment can be found from Heroku Development Center
+https://devcenter.heroku.com/articles/deploying-nodejs
+
