@@ -1,0 +1,18 @@
+# Disclaimer: 
+This repository contains IoT code examples that I'm using in my lectures. All are working examples, but I'm not a professional developer and my coding style is sometimes bad. Documentation and commenting is sparse but I will add more soon. Feel free to use.
+
+# Simple IoT Stack Example
+* All required codes are in MQTT_Scripts folder
+* Realization: IoT Expert Course by Opiframe and Ecitec, July – August 2019, Espoo, Finland.
+* Purpose of this project: to teach common IoT technologies and concepts by creating an IoT system from commonly used hardware (Raspberry Pi:s and DHT sensors), cloud environments (HiveMQ MQTT Broker, Heroku and Mongo Atlas) and data analysis tool (R).
+
+## Structure
+* Measurement layer consists of Rpi nodes with DHT11 temp/humid sensors and Paho MQTT PubSub Client
+* A scheduler (MQTT_index) requests data and the request (index) is also included into return topic
+* synchronous operation of Rpi nodes
+* data is easier to process
+* MQTT_mongo subscribes return topics and inserts the data to MongoDB
+* MQTT_index and MQTT_mongo are NodeJS apps that run in a “worker” process in Heroku Cloud
+* Data can be analyzed and visualized with R, mongolite API provides an easy way to connect R to MongoDB Atlas
+
+
