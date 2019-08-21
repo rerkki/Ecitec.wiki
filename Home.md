@@ -47,7 +47,7 @@ More detailed instructions on deployment can be found from Heroku Development Ce
 https://devcenter.heroku.com/articles/deploying-nodejs
 
 ### Setting up RPi nodes
-* Setup DHT11 sensor to RPi according to the instructions at the link 1 below.
+* Setup DHT11 sensor to RPi according to the instructions found at the link below.
 * Clone the RPi_node.py code to your Rpi and run it.
 * Open Public MQTT Broker App from HiveMQ.com (link 2), connect to broker and subscribe topic DHT_data/#. If everything is OK, data in JSON format appears. This requires that mqtt_index.js has been successfully deployed.
 * If all above has been done successfully, data will appear also to MongoDB database.
