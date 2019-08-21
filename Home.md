@@ -32,8 +32,8 @@ This repository contains IoT code examples that I'm using in my lectures. All ar
 `>npm install mqtt --s (mqtt_mongo and mqtt_index)` <p>
 `>npm install mongo --s (mqtt_mongo only)` <p>
 `>npm install` <p>
-`>npm add .` <p>
-`>npm commit –m “your comments here”` <p>
+`>git add .` <p>
+`>git commit –m “your comments here”` <p>
 `>heroku login` <p>
 `>heroku create` <p>
 `>git push Heroku master` <p>
