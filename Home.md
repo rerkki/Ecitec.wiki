@@ -15,4 +15,4 @@ This repository contains IoT code examples that I'm using in my lectures. All ar
 * MQTT_index and MQTT_mongo are NodeJS apps that run in a “worker” process in Heroku Cloud
 * Data can be analyzed and visualized with R, mongolite API provides an easy way to connect R to MongoDB Atlas
 
-
+https://user-images.githubusercontent.com/25122113/63435864-541a6100-c430-11e9-982e-bdb29634cf3e.PNG
