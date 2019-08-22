@@ -1,5 +1,5 @@
 ### Disclaimer: 
-This repository contains IoT code examples that I'm using in my lectures;  
+This repository contains IoT project examples;  
 
 * Arduino folder contains examples for Arduino & GSM Shield (PubSub Client), ESP32 (Thingspeak Client) and Arduino MKR1000 (Thingspeak Client). 
 * MQTT_Scripts folder contains a "Simple IoT Stack Example" project which demonstrates the use of MQTT protocol with Raspberry Pi and DHT sensors, MongoDB Atlas and additional NodeJS utility clients.
