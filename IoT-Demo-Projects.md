@@ -33,8 +33,8 @@ These instructions provide a rough guideline for deployment of the demo project.
 * Open terminal and browse to project folders.
 * Execute all commands below (at each project folder separately): <p>
 `>npm init` (to create Package.json) <p>
-`>npm install mqtt --s (mqtt_mongo and mqtt_index)` <p>
-`>npm install mongo --s (mqtt_mongo only)` <p>
+`>npm install mqtt --s` (do this for both mqtt_mongo and mqtt_index) <p>
+`>npm install mongo --s` (do this for mqtt_mongo only) <p>
 `>npm install` <p>
 `>git add .` <p>
 `>git commit –m “your comments here”` <p>
