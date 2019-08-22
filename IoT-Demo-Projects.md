@@ -52,6 +52,6 @@ https://devcenter.heroku.com/articles/deploying-nodejs
 * Clone the RPi_node.py code to your Rpi and run it.
 * Open Public MQTT Broker App from hivemq.com (link 2), connect to broker and subscribe topic DHT_data/#. If everything is OK, data in JSON format appears. This requires that mqtt_index.js has been successfully deployed.
 * If all above has been done successfully, data will appear also to MongoDB database.
-* More information (RPi & DHT sensors); <p> http://www.circuitbasics.com/how-to-set-up-the-dht11-humidity-sensor-on-the-raspberry-pi/. <p>
+* More information; <p> http://www.circuitbasics.com/how-to-set-up-the-dht11-humidity-sensor-on-the-raspberry-pi/. <p>
 http://www.hivemq.com/demos/websocket-client/
 
