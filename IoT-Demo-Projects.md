@@ -1,4 +1,4 @@
-# Disclaimer: 
+### Disclaimer: 
 This repository contains IoT code examples that I'm using in my lectures;  
 
 * Arduino folder contains examples for Arduino & GSM Shield (PubSub Client), ESP32 (Thingspeak Client) and Arduino MKR1000 (Thingspeak Client). 
