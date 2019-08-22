@@ -16,11 +16,12 @@ All are working examples, but I'm not a professional developer and my coding sty
 * A scheduler (mqtt_index) requests data, the request (index#) is copied into return topic. This way, the RPi nodes work synchronously and the data is easier to process afterwards.
 * The mqtt_mongo client subscribes return topics and inserts the data to MongoDB.
 * The mqtt_index and mqtt_mongo are NodeJS apps that run in a worker process in Heroku Cloud. A worker process, instead of web process, is required because the processes run as background processes.
-* The stored data can be analyzed and visualized with R, mongolite API provides an easy way to connect R to MongoDB Atlas.
+* The stored data can be analyzed and visualized with R or other data analysis tools. Mongolite API provides an easy way to connect R to MongoDB Atlas. There's a small R script, mqtt_mongo_r, for this.
 
 ![](https://user-images.githubusercontent.com/25122113/63436674-c3dd1b80-c431-11e9-9731-7513e616c4df.PNG)
 
 ## Instructions
+These instructions provide a rough guideline for deployment of the demo project. You need to set up cloud environments (Mongo DB, Heroku) and to familiarize yourself with these before trying the deployment.
 ### Setting up MongoDB database for measurement data
 * Create an account to MongoDB Atlas. Configure and test it according to instructions to see that you have access from your computer. It is easiest to configure the access from any IP address.
 * Modify the mqtt_mongo.js code so that the _MongoClient.Connect_ function includes your username, password and database address. Both database and collection names must be _DHT_data_.
