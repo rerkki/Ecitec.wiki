@@ -41,7 +41,7 @@ These instructions provide a rough guideline for deployment of the demo project.
 `>heroku login` <p>
 `>heroku create` <p>
 `>git push Heroku master` <p>
-`>scale web=0 worker=0` <p>
+`>scale web=0 worker=1` <p>
 
 You do not have to modify the _Package.JSON_ and the _Procfile files_, use these as they are. 
 More detailed instructions on deployment can be found from Heroku Development Center; <p>
