@@ -8,7 +8,7 @@ All are working examples, but I'm not a professional developer and my coding sty
 
 # Simple IoT Stack Example
 * All required codes are in MQTT_Scripts folder
-* Realization: IoT Expert Course by Opiframe and Ecitec, July – August 2019, Espoo, Finland.
+* Scope: IoT Expert Course, July – August 2019, Espoo, Finland.
 * Purpose of this project: to teach common IoT technologies and concepts by creating an IoT system from commonly used hardware (Raspberry Pi:s and DHT sensors), cloud environments (HiveMQ MQTT Broker, Heroku and Mongo Atlas) and a data analysis tool (R/R Studio).
 
 ## Structure
