@@ -12,7 +12,7 @@ All are working examples, but I'm not a professional developer and my coding sty
 * All required codes are in MQTT_Scripts folder.
 
 ## Structure
-* Measurement layer consists of Rpi nodes with DHT11 temp/humid sensors and Paho MQTT PubSub Client.
+* Measurement layer consists of RPi nodes with DHT11 temp/humid sensors and Paho MQTT PubSub Client.
 * A scheduler (mqtt_index) requests data, the request (index#) is copied into return topic. This way, the RPi nodes work synchronously and the data is easier to process afterwards.
 * The mqtt_mongo client subscribes return topics and inserts the data to MongoDB.
 * The mqtt_index and mqtt_mongo are NodeJS apps that run in a worker process in Heroku Cloud. A worker process, instead of web process, is required because the processes run as background processes.
