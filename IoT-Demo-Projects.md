@@ -7,9 +7,9 @@ This repository contains IoT project examples;
 All are working examples, but I'm not a professional developer and my coding style is sometimes bad. Documentation and commenting is sparse but I will add more soon. Feel free to use the examples in any way you like.
 
 # Simple IoT Stack Example
-* All required codes are in MQTT_Scripts folder
-* Scope: IoT Expert Course, July – August 2019, Espoo, Finland.
-* Purpose of this project: to teach common IoT technologies and concepts by creating an IoT system from commonly used hardware (Raspberry Pi:s and DHT sensors), cloud environments (HiveMQ MQTT Broker, Heroku and Mongo Atlas) and a data analysis tool (R/R Studio).
+* Purpose: Project has been used as a demo in IoT Expert Course, July – August 2019, Espoo, Finland.
+* Scope: To teach common IoT technologies and concepts by creating an IoT system from commonly used hardware (Raspberry Pi:s and DHT sensors), cloud environments (HiveMQ MQTT Broker, Heroku and Mongo Atlas) and a data analysis tool (R/R Studio).
+* All required codes are in MQTT_Scripts folder.
 
 ## Structure
 * Measurement layer consists of Rpi nodes with DHT11 temp/humid sensors and Paho MQTT PubSub Client.
