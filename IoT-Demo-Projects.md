@@ -21,7 +21,7 @@ All are working examples, but I'm not a professional developer and my coding sty
 ![](https://user-images.githubusercontent.com/25122113/63436674-c3dd1b80-c431-11e9-9731-7513e616c4df.PNG)
 
 ## Instructions
-These instructions provide a rough guideline for deployment of the demo project. You need to set up cloud environments (Mongo DB, Heroku) and to familiarize yourself with these before trying the deployment.
+These instructions provide a rough guideline for deployment of the demo project. The deployment is quite straightforward, but you need to set up cloud environments (Mongo DB, Heroku) and to familiarize yourself with these before trying the deployment. The examples can also be deployed locally.
 ### Setting up MongoDB database for measurement data
 * Create an account to MongoDB Atlas. Configure and test it according to instructions to see that you have access from your computer. It is easiest to configure the access from any IP address.
 * Modify the mqtt_mongo.js code so that the _MongoClient.Connect_ function includes your username, password and database address. Both database and collection names must be _DHT_data_.
